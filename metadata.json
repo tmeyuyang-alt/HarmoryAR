@@ -1,0 +1,5 @@
+{
+  "name": "AR Vision Control",
+  "description": "Professional control center for Ray Neo AR glasses synchronization, featuring patient management, layout customization, and real-time data monitoring.",
+  "requestFramePermissions": []
+}

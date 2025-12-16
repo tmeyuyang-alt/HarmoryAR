@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="HarmonyAR Icon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4b7bec"/>
+      <stop offset="100%" stop-color="#00c4b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" ry="96" fill="url(#bg)"/>
+  <path d="M162 214c0-53 42-96 94-96s94 43 94 96-42 96-94 96-94-43-94-96Zm94-62c-34 0-62 28-62 62s28 62 62 62 62-28 62-62-28-62-62-62Z" fill="#ffffff"/>
+  <path d="M142 352c0-46 42-84 94-84s94 38 94 84c0 16-47 28-94 28s-94-12-94-28Z" fill="#ffffff" opacity="0.9"/>
+</svg>

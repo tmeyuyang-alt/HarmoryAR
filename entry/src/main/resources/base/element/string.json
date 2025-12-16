@@ -1,0 +1,5 @@
+{
+  "module_desc": "HarmonyOS entry module for AR Vision Control",
+  "EntryAbility_desc": "Launches the embedded AR Vision Control web experience",
+  "EntryAbility_label": "AR Vision Control"
+}

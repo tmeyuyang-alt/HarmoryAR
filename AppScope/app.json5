@@ -1,0 +1,9 @@
+{
+  "app": {
+    "bundleName": "com.harmory.arvision",
+    "vendor": "Harmory",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "apiReleaseType": "Release"
+  }
+}

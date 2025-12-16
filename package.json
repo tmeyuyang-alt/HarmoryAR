@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:harmony": "vite build && rm -rf entry/src/main/resources/rawfile && mkdir -p entry/src/main/resources/rawfile && cp -r dist/* entry/src/main/resources/rawfile/"
   },
   "dependencies": {
     "lucide-react": "^0.560.0",

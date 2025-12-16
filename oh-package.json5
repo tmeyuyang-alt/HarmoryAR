@@ -1,0 +1,13 @@
+{
+  "name": "harmoryar",
+  "version": "1.0.0",
+  "description": "HarmonyOS wrapper for the AR Vision Control web experience",
+  "repository": "",
+  "dependencies": {
+    "entry": "file:./entry"
+  },
+  "devDependencies": {
+    "@ohos/hvigor": "^4.1.0",
+    "@ohos/hvigor-ohos-plugin": "^4.1.0"
+  }
+}
